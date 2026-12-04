@@ -9,4 +9,4 @@ size_per_file = float(input("Enter the average size of each file (MB): "))
 
 total_storage = number_of_files * size_per_file
 
-print("Total storage required:", total_storage, "MB")
+print(f"Estimated total storage required: {total_storage:.2f} MB")
